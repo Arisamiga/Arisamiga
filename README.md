@@ -71,8 +71,8 @@
 ### 📚 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [“Did you know it&#39;s 365 days till christmas... Merry Christmas!! ☃️“ - Unknown](https://blog.arisamiga.rocks/post/quote46/)
 - [Mnemosyne 1.3.0 Release!](https://blog.arisamiga.rocks/post/mnemosyne1-3-0/)
-- [“Success is going from failure to failure without loss of enthusiasm.“ - Winston Churchhill](https://blog.arisamiga.rocks/post/quote45/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
